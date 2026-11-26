@@ -1,61 +1,43 @@
-# Doo AI 🚀
-One-click local AI deployment for Windows. No cloud, no hassle.
+# GitHub Pages 上线说明（Doo AI Atelier 2.0.0）
 
-[![GitHub Stars](https://img.shields.io/github/stars/Doo-AI/doo-ai.github.io?style=social)](https://github.com/Doo-AI/doo-ai.github.io)
-[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Verified-green)](https://apps.microsoft.com/detail/9NW5DNDHM1MH?hl=zh-cn&gl=CN&ocid=pdpshare)
-[![Windows Support](https://img.shields.io/badge/Windows-10%2F11-blue)](https://doo-ai.github.io/)
+这个目录就是 `https://doo-ai.github.io/` 需要发布的静态站点内容。
 
-## ✨ Features
-- 🖥️ **Local Inference**: All data stays on your device, 100% privacy.
-- ⚡ **10-Second Deployment**: No code, no complex config—deploy Llama 3.1/Qwen 3 in 10s (see demo video).
-- 🎯 **Windows Optimized**: Native support for Windows 10/11, Microsoft Store verified.
+## 发布步骤
 
-## 🎬 Demo
-<!-- B站视频封面+跳转链接 -->
-[![Doo AI 10秒部署本地AI](https://i0.hdslb.com/bfs/archive/2e1c6a6b4c8d9e7f1a2b3c4d5e6f7a8b9c0d1e2f.jpg)](https://www.bilibili.com/video/BV1Tqz7BbEPN/?spm_id_from=333.337.search-card.all.clic[...]
-*Video: 10-second local AI deployment with Doo AI (no code required)*
+1. 打开 `doo-ai/doo-ai.github.io` 仓库。
+2. 把本目录内的所有文件复制到仓库根目录（保持 `assets/` 与 `en/` 结构）：
+   - `index.html`
+   - `en/index.html`
+   - `privacy.html`
+   - `support.html`
+   - `styles.css`
+   - `.nojekyll`
+   - `assets/`（logo、icons、screenshots）
+3. 提交并推送，等待 GitHub Pages 重新构建。
+4. 打开以下地址确认：
+   - 中文首页：https://doo-ai.github.io/
+   - English：https://doo-ai.github.io/en/
+   - 隐私政策：https://doo-ai.github.io/privacy.html
+   - 支持：https://doo-ai.github.io/support.html
 
-## 📥 Download
-- 🛍️ **Microsoft Store**: [Get it now](https://apps.microsoft.com/detail/9NW5DNDHM1MH?hl=zh-cn&gl=CN&ocid=pdpshare)
+## 商店链接
 
-## 📖 Documentation
-Full docs: [doo-ai.github.io](https://doo-ai.github.io/)
+`index.html` 的两处商店按钮已指向 Microsoft Store 搜索「Doo AI」：
 
-## 🔧 Quick Start
-*(Match the demo video steps)*
-1. Install Doo AI from Microsoft Store
-2. Download your favorite model (e.g., Llama 3.1)
-3. Click "Deploy"—wait 10 seconds
-4. Start chatting with your local AI!
+```html
+<a class="btn primary" href="https://apps.microsoft.com/search?query=Doo%20AI" target="_blank" rel="noopener">微软商店搜索 Doo AI</a>
+```
 
-## 🤝 Contributing
-Feel free to open issues or PRs. We love feedback!
+拿到正式应用页链接后，可以把两处 `search?query=...` 替换为具体 `apps.microsoft.com/detail/...` 地址。
 
-## 📢 Feedback
-Have questions or ideas? 
-- [Open a Discussion](https://github.com/Doo-AI/doo-ai.github.io/discussions)
-- [Submit an Issue](https://github.com/Doo-AI/doo-ai.github.io/issues)
+## 不要上传
 
-## 📸 Doo AI软件截图
-Doo AI的实际操作界面展示：
+- `../store/`（Partner Center 提交材料）
+- `../packages/`（安装包）
+- `../checks/`（校验记录）
 
-![界面1](https://raw.githubusercontent.com/Doo-AI/doo-ai.github.io/main/images/00.png)
+## 注意
 
-![界面2](https://raw.githubusercontent.com/Doo-AI/doo-ai.github.io/main/images/01.png)
-
-![界面3](https://raw.githubusercontent.com/Doo-AI/doo-ai.github.io/main/images/02.png)
-
-![界面4](https://raw.githubusercontent.com/Doo-AI/doo-ai.github.io/main/images/04.png)
-
-![界面5](https://raw.githubusercontent.com/Doo-AI/doo-ai.github.io/main/images/05.png)
-
-### ❤️ Support Doo AI Development
-If Doo AI helps you with one-click local AI deployment, consider supporting the independent developer via PayPal:  
-[Donate to Doo AI (PayPal)](https://paypal.me/DooAIsuppot?locale.x=zh_XC&country.x=C2)  
-
-**How funds will be used**:  
-- Adaptation of new AI models (e.g., Llama 3.1, Qwen 3)  
-- Optimization of RAG feature and Windows compatibility  
-- Maintenance of server and technical support  
-
-Your support keeps Doo AI updated and free for core functions!
+- 不要在这个仓库里放 API Key、用户数据、日志或安装包。
+- 隐私政策和支持页的联系邮箱统一为 `doo-ai@foxmail.com`。
+- 站点不使用 Jekyll，`.nojekyll` 必须保留。

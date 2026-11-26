@@ -1,109 +1,157 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="color-scheme" content="dark light" />
-  <title>Doo AI 隐私政策</title>
-  <meta name="description" content="Doo AI 隐私政策：数据收集、使用、存储与删除方式。" />
-  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="styles.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doo AI Atelier 隐私政策 | Privacy Policy</title>
+<style>
+  :root { --ink: #1f2430; --sub: #5b6472; --line: #e3e6ec; --bg: #ffffff; --card: #f6f7fa; --accent: #4460ff; }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 40px 20px 80px; background: var(--bg); color: var(--ink);
+         font: 15px/1.75 -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+  .wrap { max-width: 860px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 6px; }
+  .meta { color: var(--sub); font-size: 13px; margin-bottom: 28px; }
+  h2 { font-size: 18px; margin: 34px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+  h3 { font-size: 15px; margin: 20px 0 6px; }
+  p, li { color: #333b47; }
+  ul { padding-left: 22px; margin: 8px 0; }
+  li { margin: 4px 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 18px; margin: 12px 0; }
+  .en { margin-top: 56px; padding-top: 24px; border-top: 2px solid var(--line); }
+  a { color: var(--accent); }
+  code { background: var(--card); border-radius: 4px; padding: 1px 6px; font-size: 13px; }
+</style>
 </head>
 <body>
-  <header class="nav">
-    <div class="container">
-      <div class="nav-inner">
-        <a class="brand" href="index.html">
-          <img src="assets/logo.svg" alt="Doo AI" />
-          <div>
-            <div class="name">Doo AI</div>
-            <div class="tag">隐私政策</div>
-          </div>
-        </a>
-        <nav class="nav-links" aria-label="页面导航">
-          <a class="btn" href="index.html">返回首页</a>
-        </nav>
-      </div>
-    </div>
-  </header>
+<div class="wrap">
 
-  <main class="section">
-    <div class="container">
-      <h2>隐私政策（模板，可直接用于商店审核）</h2>
-      <p class="lead">请根据你们的实际实现逐条核对并修改。微软商店通常要求提供可公开访问的隐私政策 URL。</p>
+  <p style="margin:0 0 18px;font-size:14px"><a href="./">← 返回 Doo AI Atelier 首页</a></p>
 
-      <div class="card">
-        <div class="card-head">
-          <div class="icon"><img src="assets/icons/hard-drive.svg" alt="" /></div>
-          <div>
-            <div class="title">1. 我们收集哪些数据？</div>
-            <small>默认建议：最小化收集</small>
-          </div>
-        </div>
-        <ul>
-          <li><b>对话内容/文档内容：</b>默认仅存储在你的本地设备上，不会上传到我们的服务器。（如有云同步/遥测，请明确列出）</li>
-          <li><b>应用日志：</b>可能在本地生成运行日志用于排查故障。你可以在设置中清理或关闭（以实际功能为准）。</li>
-          <li><b>崩溃信息：</b>如启用崩溃上报，请说明收集内容、用途与关闭方式。（如不启用，请写明“不上传”）</li>
-        </ul>
-      </div>
+  <h1>Doo AI Atelier 隐私政策</h1>
+  <p class="meta">生效日期 / Effective: 2026-11-27　|　版本: 2.0</p>
 
-      <div class="card" style="margin-top:14px">
-        <div class="card-head">
-          <div class="icon"><img src="assets/icons/settings.svg" alt="" /></div>
-          <div>
-            <div class="title">2. 数据如何使用？</div>
-            <small>建议写清用途与范围</small>
-          </div>
-        </div>
-        <ul>
-          <li>用于提供本地模型管理、对话、知识库检索等核心功能</li>
-          <li>用于本地性能优化与故障排查（如：仅在设备上分析）</li>
-          <li>不用于广告投放与第三方营销（如确实如此）</li>
-        </ul>
-      </div>
+  <p>我们（Doo AI Atelier 开发者）非常重视你的隐私。<strong>Doo AI Atelier 是一款本地优先的桌面 AI 工作站：</strong>你的对话、文件与密钥默认保存在你自己的电脑上，应用自身不收集、不上传、不出售任何个人数据。本政策说明哪些数据保存在哪里、何时离开你的设备，以及你拥有哪些控制权。</p>
 
-      <div class="card" style="margin-top:14px">
-        <div class="card-head">
-          <div class="icon"><img src="assets/icons/database.svg" alt="" /></div>
-          <div>
-            <div class="title">3. 数据存储与保留</div>
-            <small>建议写明存储位置与保留策略</small>
-          </div>
-        </div>
-        <ul>
-          <li>默认存储于你的本地设备（例如：本地数据库/文件）</li>
-          <li>保留期限：直到你手动删除，或卸载应用时一并移除（以实际行为为准）</li>
-        </ul>
-      </div>
+  <div class="card">
+    <strong>一句话摘要：</strong>数据在你的电脑上；没有遥测；只有当你主动使用云模型功能时，请求才会由你的设备直接发往<em>你自己配置的</em>模型服务商。
+  </div>
 
-      <div class="card" style="margin-top:14px">
-        <div class="card-head">
-          <div class="icon"><img src="assets/icons/message.svg" alt="" /></div>
-          <div>
-            <div class="title">4. 你的权利：查看、导出、删除</div>
-            <small>商店审核常看这一项</small>
-          </div>
-        </div>
-        <ul>
-          <li>你可以在应用内查看与管理会话历史、知识库文档（以实际功能为准）</li>
-          <li>你可以导出数据或通过卸载应用删除本地数据</li>
-          <li>如需人工支持，请联系：support@dooai.com（可替换为真实支持邮箱）</li>
-        </ul>
-      </div>
+  <h2>一、我们收集什么</h2>
+  <p>应用<strong>不包含</strong>任何遥测、埋点、崩溃上报或用户行为分析组件；开发者不接收任何使用统计。</p>
+  <p>以下数据仅保存在你的本地电脑，开发者无法访问：</p>
+  <ul>
+    <li><strong>对话与消息</strong>：保存在本地数据库（应用数据目录内的 memory.db）。</li>
+    <li><strong>设置与偏好</strong>：本地 settings.json（主题、语言、权限开关等）。</li>
+    <li><strong>附件与文档</strong>：你导入的附件、编辑的文档、AI 生成的导出文件，保存在本地磁盘（默认工作目录 <code>%USERPROFILE%\DooAI</code> 或你自定义的目录）。</li>
+    <li><strong>插件与技能</strong>：AI 生成或你导入的插件/技能，保存在工作目录，安装均需你的确认。</li>
+    <li><strong>本地模型</strong>：你选择安装的本地模型运行时与模型文件，保存在本地。</li>
+  </ul>
 
-      <div class="callout" style="margin-top:14px">
-        生效日期：2026-01-14（可修改）<br/>
-        联系方式：support@dooai.com（请替换为可用渠道）
-      </div>
-    </div>
-  </main>
+  <h2>二、API 密钥（API Key）</h2>
+  <ul>
+    <li>云模型服务商的 API Key 由你自行配置，<strong>加密后存储在本地密钥库（KeyVault）</strong>，仅用于在你的设备上签名请求。</li>
+    <li>配置导出功能<strong>不包含</strong>任何 API Key / Token。</li>
+    <li>开发者不会看到、也不会收集你的任何密钥。</li>
+  </ul>
 
-  <footer class="footer">
-    <div class="container">
-      <small>此页面为隐私政策模板，请务必按实际实现修订。</small>
-    </div>
-  </footer>
+  <h2>三、数据何时会离开你的设备</h2>
+  <h3>1. 云模型服务（由你发起、由你自己的账号直连）</h3>
+  <p>当你选择使用云模型（如 DeepSeek、智谱AI 或自定义 OpenAI 兼容端点）时：</p>
+  <ul>
+    <li>你的对话内容会由<strong>你的设备直接发送给该模型服务商</strong>；请求不经我们的服务器转发。</li>
+    <li>你发送什么、用哪家服务商，完全由你在应用内自行配置与选择。</li>
+    <li>相关数据的处理受该服务商隐私政策约束——请查阅你所用服务商的条款。</li>
+  </ul>
+  <h3>2. 联网功能（仅在你主动触发时）</h3>
+  <p>网页搜索、打开网页、HTTP 请求、内置浏览器访问、Edge 语音合成等联网功能，均只在<strong>你（或你明确授权的 AI 任务）</strong>主动触发时，由你的设备直接访问对应的目标网站或服务。</p>
+  <h3>3. 本地模型</h3>
+  <p>使用本地模型（llama.cpp 等本地引擎）进行推理时，<strong>数据不出你的设备</strong>。</p>
 
-  <script src="app.js" defer></script>
+  <h2>四、敏感权限与你的控制权</h2>
+  <ul>
+    <li><strong>屏幕捕获 / 剪贴板 / 文件读写 / 命令执行</strong>：仅在你（或你明确授权的 AI 任务）主动触发对应功能时使用；你可以在 设置 → 执行与权限 中关闭任意能力、开启“执行前问我”确认模式、或将文件访问收紧到指定白名单。</li>
+    <li><strong>工作目录</strong>：技能、插件、右键菜单等可改内容保存在你可见的工作目录中，你可以随时备份、迁移或删除。</li>
+    <li><strong>卸载即清除</strong>：从系统卸载应用将移除其程序文件；你保存在工作目录中的个人文件不会被自动删除，由你自行处置。</li>
+  </ul>
+
+  <h2>五、第三方组件</h2>
+  <ul>
+    <li>应用自带 Electron/Chromium、TinyMCE 编辑器、Python 运行时及开源依赖库；这些组件随安装包分发，用于提供界面、编辑、文档解析与本地运行时能力。</li>
+    <li>插件、MCP 连接器与本地模型引擎均为<strong>用户显式安装/连接</strong>的本地组件，不在安装时预装第三方插件或模型。</li>
+    <li>应用本身不内置广告、不进行任何推广跟踪。</li>
+  </ul>
+
+  <h2>六、儿童隐私</h2>
+  <p>本应用不面向 13 岁以下儿童，不会有意收集儿童的个人信息。</p>
+
+  <h2>七、政策更新</h2>
+  <p>若应用的数据处理方式发生变化（例如新增可选的云功能），我们会同步更新本政策并在应用内公告。重大变化会提高版本号并注明生效日期。</p>
+
+  <h2>八、联系方式</h2>
+  <p>对本政策或数据处理有任何疑问、更正或删除请求，请联系：<strong>doo-ai@foxmail.com</strong>（如应用内提供了举报/反馈入口，也可通过该入口提交）。</p>
+
+  <!-- ==================== English ==================== -->
+  <div class="en">
+    <h1>Doo AI Atelier Privacy Policy</h1>
+    <p class="meta">Effective: 2026-11-27　|　Version: 2.0</p>
+
+    <p>We take your privacy seriously. <strong>Doo AI Atelier is a local-first desktop AI workstation:</strong> your conversations, files, and API keys stay on your own computer by default. The app collects no personal data — there is no telemetry, no analytics, and no crash reporting. This policy explains what is stored locally, when data ever leaves your device, and the controls you have.</p>
+
+    <div class="card"><strong>TL;DR:</strong> Your data lives on your machine. No telemetry. Requests only leave your device when you actively use a cloud model — and they go directly from your device to the provider <em>you</em> configured, with <em>your</em> own key.</div>
+
+    <h2>1. What We Collect</h2>
+    <p>Nothing. The developer receives no usage statistics. The following data is stored locally only, and is never accessible to the developer:</p>
+    <ul>
+      <li><strong>Conversations &amp; messages</strong> — local database (memory.db in the app data directory).</li>
+      <li><strong>Settings &amp; preferences</strong> — local settings.json (theme, language, permission toggles, etc.).</li>
+      <li><strong>Attachments &amp; documents</strong> — files you import, edit, or ask the AI to generate are saved on your disk (working directory <code>%USERPROFILE%\DooAI</code> by default, or a folder you choose).</li>
+      <li><strong>Plugins &amp; skills</strong> — AI-generated or imported plugins/skills live in the working directory; every install requires your confirmation.</li>
+      <li><strong>Local models</strong> — any local model runtime and model files you choose to install stay on your machine.</li>
+    </ul>
+
+    <h2>2. API Keys</h2>
+    <ul>
+      <li>Cloud provider keys are configured by you and stored <strong>encrypted in the local KeyVault</strong>; they are used only to sign requests from your device.</li>
+      <li>Config export <strong>never includes</strong> API keys or tokens.</li>
+      <li>The developer never sees or collects any of your keys.</li>
+    </ul>
+
+    <h2>3. When Data Leaves Your Device</h2>
+    <h3>Cloud models (initiated by you, direct from your account)</h3>
+    <ul>
+      <li>When you use a cloud model (e.g., DeepSeek, Zhipu, or a custom OpenAI-compatible endpoint), conversation content is sent <strong>directly from your device to that provider</strong>; requests are not proxied through our servers.</li>
+      <li>You choose the provider and the content; the provider's own privacy policy governs its handling of that data.</li>
+    </ul>
+    <h3>Online features (only on your explicit trigger)</h3>
+    <p>Web search, opening web pages, HTTP requests, the built-in browser, and Edge text-to-speech all contact the target site or service directly from your device, only when triggered by you (or an AI task you explicitly authorized).</p>
+    <h3>Local models</h3>
+    <p>Inference with local engines (e.g., llama.cpp) <strong>never leaves your device</strong>.</p>
+
+    <h2>4. Sensitive Permissions &amp; Your Controls</h2>
+    <ul>
+      <li><strong>Screen capture / clipboard / file access / shell</strong> — used only when triggered by you (or an explicitly authorized AI task). You can disable any capability, enable confirm-before-execute, or restrict file access to a whitelist in Settings → Execution &amp; Permissions.</li>
+      <li><strong>Working directory</strong> — editable assets (skills, plugins, context menus) live in a folder you can see, back up, move, or delete at any time.</li>
+      <li><strong>Uninstall</strong> — uninstalling removes the program; personal files in your working directory are never auto-deleted.</li>
+    </ul>
+
+    <h2>5. Third-Party Components</h2>
+    <ul>
+      <li>The app bundles open-source components such as Electron/Chromium, the TinyMCE editor, the Python runtime and dependency libraries; they ship with the installer to provide the UI, editing, document parsing and local runtime.</li>
+      <li>Plugins, MCP connectors and local-model engines are <strong>installed or connected explicitly by you</strong>; no third-party plugins or models are pre-installed.</li>
+      <li>No ads, no promotional tracking.</li>
+    </ul>
+
+    <h2>6. Children</h2>
+    <p>The app is not directed at children under 13, and we do not knowingly collect their personal information.</p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>If data handling changes (e.g., an optional cloud feature is added), we will update this policy, bump its version, and announce it in-app.</p>
+
+    <h2>8. Contact</h2>
+    <p>Questions, corrections, or deletion requests: <strong>doo-ai@foxmail.com</strong>.</p>
+  </div>
+
+</div>
 </body>
 </html>

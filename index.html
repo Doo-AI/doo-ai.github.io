@@ -3,477 +3,391 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="color-scheme" content="dark light" />
-
-  <title>Doo AI｜本地AI模型管理与交互应用（Windows）</title>
-  <meta name="description" content="Doo AI 是一款面向 Windows 的本地 AI 模型管理与交互桌面应用：隐私优先、CPU/GPU 推理、模型扫描管理、聊天与 RAG 知识库、语音交互、角色与工具系统。" />
-
-  <meta property="og:title" content="Doo AI｜本地AI模型管理与交互应用（Windows）" />
-  <meta property="og:description" content="隐私优先 · 本地运行 · 模型管理 · 聊天 · RAG 知识库 · 语音交互" />
+  <meta name="color-scheme" content="dark" />
+  <title>Doo AI Atelier｜让 AI 为你开发扩展的本地 AI 工作站</title>
+  <meta name="description" content="Doo AI Atelier 不是固定功能清单：你描述需求，AI 会开发插件、技能与工作流，把应用扩展成更适合你的专属工作台。对话、文档、本地模型与 MCP 都在同一个桌面应用里，数据默认留在本机。" />
+  <meta property="og:title" content="Doo AI Atelier｜让 AI 为你开发扩展的本地 AI 工作站" />
+  <meta property="og:description" content="AI 为你开发插件、技能与工作流 · 本地优先 · 文档工作站 · 本地模型 · MCP · 每一步可审阅、可回放、可撤销。" />
   <meta property="og:type" content="website" />
-
-  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  <meta property="og:image" content="https://doo-ai.github.io/assets/screenshots/01-main.png" />
+  <link rel="icon" href="assets/icon.png" />
+  <link rel="alternate" hreflang="en" href="https://doo-ai.github.io/en/" />
+  <link rel="alternate" hreflang="zh-CN" href="https://doo-ai.github.io/" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <a class="skip" href="#main">跳到主要内容</a>
-
   <header class="nav">
-    <div class="container">
-      <div class="nav-inner">
-        <a class="brand" href="#top" aria-label="Doo AI 首页">
-          <img src="assets/logo.svg" alt="Doo AI" />
-          <div>
-            <div class="name">Doo AI</div>
-            <div class="tag">本地模型管理 · 聊天 · RAG · 语音</div>
-          </div>
-        </a>
-
-        <nav class="nav-links" aria-label="页面导航">
-          <a href="#features">功能</a>
-          <a href="#workflow">流程</a>
-          <a href="#requirements">系统要求</a>
-          <a href="#privacy">隐私</a>
-          <a href="#faq">FAQ</a>
-          <a class="btn ghost" href="privacy.html">隐私政策</a>
-          <button class="btn" type="button" data-theme-toggle aria-pressed="false">
-            <span class="ic" aria-hidden="true"><img src="assets/icons/settings.svg" alt="" /></span>
-            <span data-theme-label>深色</span>
-          </button>
-        </nav>
-      </div>
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Doo AI Atelier 首页">
+        <img src="assets/logo.svg" alt="" />
+        <div>
+          <div class="name">Doo AI Atelier</div>
+          <div class="tag">可扩展的本地优先 AI 工作站</div>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="页面导航">
+        <a href="#extend">AI 扩展</a>
+        <a href="#features">功能</a>
+        <a href="#whats-new">2.0 重构</a>
+        <a href="#requirements">系统要求</a>
+        <a href="#privacy">隐私</a>
+        <a href="#faq">FAQ</a>
+        <a href="en/" title="English version" class="lang-link">EN</a>
+        <a class="btn ghost" href="privacy.html">隐私政策</a>
+        <a class="btn" href="support.html">支持</a>
+      </nav>
     </div>
   </header>
 
-  <main id="main">
-    <section class="hero" id="top">
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow"><span class="dot"></span>Windows 10 / 11 · 本地优先 · AI 自扩展</div>
+          <h1>让 AI 为你造工具，<br /><span class="grad">长成你的专属工作台</span></h1>
+          <p class="hero-sub">
+            Doo AI Atelier 不是一份固定功能清单：你描述需求，AI 会开发插件、技能与工作流，
+            把应用扩展成更适合你的样子。对话、文档、本地模型与 MCP 都在同一个桌面工作台里；
+            功能页还能拆成独立浮窗，按你的需要任意布局，数据默认留在本机。
+          </p>
+          <div class="hero-cta">
+            <a class="btn primary" href="https://apps.microsoft.com/search?query=Doo%20AI" target="_blank" rel="noopener">
+              <img class="ic" src="assets/icons/model.svg" alt="" />
+              微软商店搜索 Doo AI
+            </a>
+            <a class="btn" href="#extend">
+              <img class="ic" src="assets/icons/robot.svg" alt="" />
+              看 AI 如何扩展
+            </a>
+            <a class="btn ghost" href="support.html">支持与联系</a>
+          </div>
+          <div class="kpis" aria-label="产品亮点">
+            <div class="kpi"><b>AI 开发扩展</b> · 插件 / 技能 / 工作流</div>
+            <div class="kpi"><b>全浮窗</b> · 功能页独立成窗、任意布局</div>
+            <div class="kpi"><b>本地优先</b> · 数据默认不出机</div>
+            <div class="kpi"><b>无遥测</b> · 无埋点 / 无崩溃上报</div>
+          </div>
+        </div>
+        <div>
+          <div class="shot-frame">
+            <img src="assets/screenshots/01-main.png" alt="Doo AI Atelier 主界面" fetchpriority="high" />
+          </div>
+          <div class="shot-caption">Doo AI Atelier 2.0 · 主界面</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="extend">
       <div class="container">
-        <div class="hero-grid">
+        <div class="section-head">
           <div>
-            <div class="h-eyebrow"><span class="dot"></span>Windows 10/11 · 本地运行 · 无需云端</div>
-            <h1 class="h-title">把 AI 留在本地：
-              <br/>管理模型、构建知识库、随时对话</h1>
-            <p class="h-sub">Doo AI 是一款面向 Windows 的本地 AI 桌面应用，支持 CPU/GPU 推理、模型扫描与参数配置、聊天交互、RAG 知识库、语音与角色系统。
-              <br/>适合个人隐私场景与离线办公环境。</p>
-
-            <div class="hero-cta">
-              <a class="btn primary" href="#download" aria-label="前往下载与商店链接">
-                <span class="ic" aria-hidden="true"><img src="assets/icons/model.svg" alt="" /></span>
-                微软商店下载
-              </a>
-              <a class="btn" href="support.html">
-                <span class="ic" aria-hidden="true"><img src="assets/icons/message.svg" alt="" /></span>
-                支持与联系
-              </a>
-              <a class="btn ghost" href="#screens">查看页面素材规范</a>
-            </div>
-
-            <div class="kpis" aria-label="亮点概览">
-              <div class="kpi"><b>隐私优先</b>：默认本地处理</div>
-              <div class="kpi"><b>高性能</b>：CPU/GPU 推理</div>
-              <div class="kpi"><b>RAG</b>：向量+关键词检索</div>
-              <div class="kpi"><b>多会话</b>：历史记录与导出</div>
-            </div>
+            <div class="kicker">最大亮点</div>
+            <h2>缺什么能力，让 AI 现做一个</h2>
           </div>
-
-          <aside class="panel" aria-label="产品预览">
-            <div class="preview">
-              <div class="preview-top">
-                <div class="badge"><span class="pill" aria-hidden="true"></span>本地运行 · 离线可用（取决于模型）</div>
-                <div class="badge">版本：1.0.21</div>
-              </div>
-
-              <div class="preview-card">
-                <div style="display:flex; gap:10px; align-items:center;">
-                  <span class="ic" aria-hidden="true"><img src="assets/icons/search.svg" alt="" /></span>
-                  <div style="font-weight:820; letter-spacing:-.2px;">智能扫描与发现模型</div>
-                </div>
-                <p style="margin:10px 0 0; color:var(--muted); line-height:1.55; font-size:13px;">
-                  自动扫描文件夹识别模型文件，支持批量导入与状态监控；提供参数定制、资源监控与日志。
-                </p>
-              </div>
-
-              <div class="mini">
-                <div class="mini-tile">
-                  <div class="t"><img src="assets/icons/message.svg" alt="" />聊天交互</div>
-                  <p>多轮上下文、Markdown 渲染、历史检索、导入导出。</p>
-                </div>
-                <div class="mini-tile">
-                  <div class="t"><img src="assets/icons/database.svg" alt="" />RAG 知识库</div>
-                  <p>文档导入与分块，向量检索 + BM25，重排序与知识注入。</p>
-                </div>
-              </div>
-
-              <div class="mini" style="margin-top:0">
-                <div class="mini-tile">
-                  <div class="t"><img src="assets/icons/gpu.svg" alt="" />硬件加速</div>
-                  <p>充分利用 CPU/GPU，提供更流畅的本地推理体验。</p>
-                </div>
-                <div class="mini-tile">
-                  <div class="t"><img src="assets/icons/microphone.svg" alt="" />语音交互</div>
-                  <p>TTS 中英文语音播报适配多场景使用。</p>
-                </div>
-              </div>
-
-              <div class="callout" style="margin-top:4px">
-                提示：微软商店上架页通常需要“隐私政策 URL”和“支持 URL”。本仓库已提供对应页面：<a href="privacy.html"><b>privacy.html</b></a> 与 <a href="support.html"><b>support.html</b></a>。
-              </div>
-            </div>
-          </aside>
+          <p>
+            Doo AI Atelier 的核心不是固定功能，而是“能被 AI 改造”。你不需要等版本更新，也不需要自己写代码：
+            把需求说清楚，AI 会把扩展做出来、测试好、装进去。
+          </p>
         </div>
+        <div class="grid three">
+          <div class="card">
+            <div class="icon"><img src="assets/icons/robot.svg" alt="" /></div>
+            <h3>一句话开发插件</h3>
+            <p>AI 规划、写代码、静态扫描、沙箱测试、修复与安装；高风险权限必须你确认，插件可随时停用或删除。</p>
+          </div>
+          <div class="card">
+            <div class="icon"><img src="assets/icons/grid.svg" alt="" /></div>
+            <h3>把流程沉淀成技能 / 工作流</h3>
+            <p>一次成功的做法可以保存为技能或工作流，下次一句话复用；技能可导入导出，工作流可查看每一步运行记录。</p>
+          </div>
+          <div class="card">
+            <div class="icon"><img src="assets/icons/highlight.svg" alt="" /></div>
+            <h3>越用越像你的工作台</h3>
+            <p>插件 UI、主界面挂件、右键菜单、提示词、记忆模块与 MCP 都能按你的习惯扩展，而不是被固定菜单限制。</p>
+          </div>
+        </div>
+        <div class="card accent" style="margin-top:14px">
+          <h3>不是“功能更多”，而是“功能由你定义”</h3>
+          <p>
+            同一个 Doo AI Atelier，可以是写作台、文件整理器、资料检索器、小游戏工坊，或你明天才想到的东西。
+            AI 负责把想法变成可安装的扩展，你负责决定要不要装、给多少权限、什么时候删掉。
+            功能页还能独立成浮窗，让你把扩展和主工作台按自己的习惯摆放。
+          </p>
+        </div>
+        <div class="shot-frame" style="margin-top:14px">
+          <img src="assets/screenshots/06-ai-execution.png" alt="AI 执行插件开发与测试并留下工具记录" loading="lazy" />
+        </div>
+        <div class="shot-caption">AI 不只给建议：它会执行、测试，并留下可审阅的工具记录。</div>
       </div>
     </section>
 
-    <section class="section" id="features">
+    <section id="layout">
       <div class="container">
-        <h2>主要功能</h2>
-        <p class="lead">围绕“本地模型生命周期 + 高效交互 + 知识增强”，提供完整的桌面端能力闭环。</p>
-
-        <div class="grid cols-3">
+        <div class="section-head">
+          <div>
+            <div class="kicker">全浮窗工作台</div>
+            <h2>功能页独立成窗，按你的方式摆</h2>
+          </div>
+          <p>
+            不把所有事情塞进一个固定窗口：对话、文档、插件、设置、MCP、工作流等功能页可以拆成独立浮窗，
+            多开、跨屏、自由拖动与缩放，按你的工作流任意布局。
+          </p>
+        </div>
+        <div class="grid two">
           <div class="card">
-            <div class="card-head">
-              <div class="icon"><img src="assets/icons/model.svg" alt="" /></div>
-              <div>
-                <div class="title">模型管理</div>
-                <small>扫描、导入、配置、监控</small>
-              </div>
-            </div>
+            <div class="icon"><img src="assets/icons/monitor.svg" alt="" /></div>
+            <h3>独立成窗，多开并行</h3>
             <ul>
-              <li>自动扫描文件夹并识别模型文件</li>
-              <li>参数定制：温度、上下文、批处理等</li>
-              <li>加载进度、资源占用、日志与状态可视化</li>
+              <li>对话、文档、插件、设置、MCP、工作流等功能页可脱离主窗。</li>
+              <li>同一功能可多开：多篇文档、多个会话、多个插件同时打开。</li>
+              <li>自由拖动与缩放、跨屏摆放、最小化驻留；双屏工作流更顺手。</li>
             </ul>
           </div>
-
-          <div class="card">
-            <div class="card-head">
-              <div class="icon"><img src="assets/icons/message.svg" alt="" /></div>
-              <div>
-                <div class="title">聊天交互</div>
-                <small>多轮对话与会话管理</small>
-              </div>
-            </div>
-            <ul>
-              <li>自然多轮对话，保持上下文连贯</li>
-              <li>Markdown 渲染（代码高亮、表格等）</li>
-              <li>历史记录、检索、导入导出</li>
-            </ul>
-          </div>
-
-          <div class="card">
-            <div class="card-head">
-              <div class="icon"><img src="assets/icons/database.svg" alt="" /></div>
-              <div>
-                <div class="title">RAG 知识库</div>
-                <small>检索增强生成</small>
-              </div>
-            </div>
-            <ul>
-              <li>多格式文档导入与智能分块</li>
-              <li>向量检索 + BM25 混合检索</li>
-              <li>重排序与知识注入，提升回答可信度</li>
-            </ul>
-          </div>
-
-          <div class="card">
-            <div class="card-head">
-              <div class="icon"><img src="assets/icons/microphone.svg" alt="" /></div>
-              <div>
-                <div class="title">语音交互</div>
-                <small>TTS / STT</small>
-              </div>
-            </div>
-            <ul>
-              <li>文字转语音：多引擎可选</li>
-              <li>自动播报与参数调节（音量/语速/音色）</li>
-              <li>语音转文字输入（实时）</li>
-            </ul>
-          </div>
-
-          <div class="card">
-            <div class="card-head">
-              <div class="icon"><img src="assets/icons/brain.svg" alt="" /></div>
-              <div>
-                <div class="title">角色系统</div>
-                <small>预设 + 自定义</small>
-              </div>
-            </div>
-            <ul>
-              <li>多种预设角色：助手、翻译、程序员等</li>
-              <li>支持系统提示词与行为特征配置</li>
-              <li>可为角色绑定专属知识库</li>
-            </ul>
-          </div>
-
-          <div class="card">
-            <div class="card-head">
-              <div class="icon"><img src="assets/icons/settings.svg" alt="" /></div>
-              <div>
-                <div class="title">工具与系统集成</div>
-                <small>桌面深度集成</small>
-              </div>
-            </div>
-            <ul>
-              <li>系统托盘、通知、快捷方式与高 DPI 适配</li>
-              <li>插件化工具：文件/系统/网络等能力扩展</li>
-              <li>本地数据管理与迁移</li>
-            </ul>
+          <div class="shot-frame">
+            <img src="assets/screenshots/05-multi-window.png" alt="Doo AI Atelier 多窗口协作示意" loading="lazy" />
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="workflow">
+    <section id="whats-new">
       <div class="container">
-        <h2>典型工作流程</h2>
-        <p class="lead">从“导入模型”到“知识增强对话”，几步即可开始高质量本地推理。</p>
-
-        <div class="split">
+        <div class="section-head">
+          <div>
+            <div class="kicker">Doo AI Atelier 2.0</div>
+            <h2>不是换皮，是完整重构</h2>
+          </div>
+          <p>新的品牌、新的界面、更清晰的工作流，以及更彻底的本地数据控制。2.0 与旧版沿用同一产品身份，老用户可以在商店直接更新。</p>
+        </div>
+        <div class="grid three">
           <div class="card">
-            <div class="card-head">
-              <div class="icon"><img src="assets/icons/search.svg" alt="" /></div>
-              <div class="title">1) 扫描与导入</div>
-            </div>
-            <ul>
-              <li>选择包含模型文件的文件夹</li>
-              <li>自动识别并展示模型卡片</li>
-              <li>查看加载状态与资源占用</li>
-            </ul>
+            <div class="icon"><img src="assets/icons/lightning.svg" alt="" /></div>
+            <h3>全新工作台</h3>
+            <p>对话、文档、插件、技能、MCP、工作流与本地模型集中在同一个窗口，减少来回切换。</p>
           </div>
           <div class="card">
-            <div class="card-head">
-              <div class="icon"><img src="assets/icons/settings.svg" alt="" /></div>
-              <div class="title">2) 配置与启动</div>
-            </div>
-            <ul>
-              <li>设置温度、上下文、批处理等参数</li>
-              <li>选择 CPU 或 GPU 推理模式</li>
-              <li>启动模型服务并开始对话</li>
-            </ul>
+            <div class="icon"><img src="assets/icons/grid.svg" alt="" /></div>
+            <h3>可组合的工作流</h3>
+            <p>把一次任务保存成可复用的工作流；插件与技能可以按需生成、导入、启用或删除。</p>
           </div>
           <div class="card">
-            <div class="card-head">
-              <div class="icon"><img src="assets/icons/database.svg" alt="" /></div>
-              <div class="title">3) 构建知识库</div>
-            </div>
-            <ul>
-              <li>拖拽导入文档（如 PDF/TXT/网页等）</li>
-              <li>自动分块、构建索引</li>
-              <li>在对话中引用知识，获得更可靠回答</li>
-            </ul>
-          </div>
-          <div class="card">
-            <div class="card-head">
-              <div class="icon"><img src="assets/icons/message.svg" alt="" /></div>
-              <div class="title">4) 管理会话</div>
-            </div>
-            <ul>
-              <li>保存历史记录并快速检索</li>
-              <li>为会话打标签、分类整理</li>
-              <li>导出为多种格式（以应用内为准）</li>
-            </ul>
+            <div class="icon"><img src="assets/icons/settings.svg" alt="" /></div>
+            <h3>出厂即干净</h3>
+            <p>安装包不预置 API Key、会话、日志或用户数据；首次启动为空状态，由你决定接入哪个模型。</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="requirements">
+    <section id="features">
       <div class="container">
-        <h2>系统要求</h2>
-        <p class="lead">不同模型对硬件要求差异很大。以下为应用建议配置范围（运行大型模型建议更高配置）。</p>
+        <div class="section-head">
+          <div>
+            <div class="kicker">核心能力</div>
+            <h2>一个能被你改造的工作台</h2>
+          </div>
+          <p>不绑定单一模型，也不把你锁在网页聊天里。你可以选择云端 API 或本地模型，把能力组合成自己的工作方式。</p>
+        </div>
+        <div class="grid three">
+          <div class="card">
+            <div class="icon"><img src="assets/icons/message.svg" alt="" /></div>
+            <h3>对话与会话</h3>
+            <p>多轮上下文、会话历史、检索与导出；对话内可以直接调用工具完成实际任务。</p>
+          </div>
+          <div class="card">
+            <div class="icon"><img src="assets/icons/file-text.svg" alt="" /></div>
+            <h3>文档工作站</h3>
+            <p>富文本编辑、Markdown 源码、模板、草稿恢复；AI 可读写、润色、续写并导出 Word / PDF / Markdown。</p>
+          </div>
+          <div class="card">
+            <div class="icon"><img src="assets/icons/robot.svg" alt="" /></div>
+            <h3>AI 开发扩展</h3>
+            <p>你描述需求，AI 生成插件并测试安装；随包内置 4 个官方技能与 3 个官方工作流，第三方扩展由你显式安装。</p>
+          </div>
+          <div class="card">
+            <div class="icon"><img src="assets/icons/model.svg" alt="" /></div>
+            <h3>本地模型</h3>
+            <p>接入 llama.cpp 等本地引擎，支持 CPU / GPU 推理；本地推理时数据不离开你的设备。自动部署需要先接入一个云端模型，已有模型文件可手动导入。</p>
+          </div>
+          <div class="card">
+            <div class="icon"><img src="assets/icons/globe.svg" alt="" /></div>
+            <h3>浏览器与 MCP</h3>
+            <p>内嵌浏览器可读网页、截图与按元素操作；MCP 连接器可接入本地工具服务。</p>
+          </div>
+          <div class="card">
+            <div class="icon"><img src="assets/icons/brain.svg" alt="" /></div>
+            <h3>记忆与隐私控制</h3>
+            <p>工作目录、文件白名单、执行前确认、能力开关；API Key 加密存储在本地 KeyVault。</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-        <table class="table" aria-label="系统要求">
-          <thead>
-            <tr>
-              <th>类别</th>
-              <th>最低</th>
-              <th>推荐</th>
-            </tr>
-          </thead>
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="kicker">界面预览</div>
+            <h2>克制、清晰、可长时间使用</h2>
+          </div>
+          <p>深浅主题、玻璃层次、可调主色与背景。界面为桌面工作流设计，而不是把网页聊天搬进窗口。</p>
+        </div>
+        <div class="shots">
+          <div class="shot-frame">
+            <img src="assets/screenshots/02-onboarding.png" alt="Doo AI Atelier 上手引导" loading="lazy" />
+          </div>
+          <div class="stack">
+            <div class="shot-frame">
+              <img src="assets/screenshots/03-settings.png" alt="Doo AI Atelier 设置中心" loading="lazy" />
+            </div>
+            <div class="shot-frame">
+              <img src="assets/screenshots/04-appearance.png" alt="Doo AI Atelier 外观设置" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="kicker">工作方式</div>
+            <h2>从一句话到一个可复用的工具</h2>
+          </div>
+          <p>不需要先学一套复杂的提示词框架。描述你要完成的事，AI 会拆解、执行，并把过程留在可审阅的记录里。</p>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <div class="num">1</div>
+            <h3>接入你的模型</h3>
+            <p>使用自己的云端 API Key，或加载本地模型。没有 Key 也可以先使用文档、文件管理与本地功能。</p>
+          </div>
+          <div class="step">
+            <div class="num">2</div>
+            <h3>描述任务</h3>
+            <p>写文档、整理文件、查资料、做一个小工具。需要执行命令、写文件或联网时，按你的权限设置确认。</p>
+          </div>
+          <div class="step">
+            <div class="num">3</div>
+            <h3>审阅与复用</h3>
+            <p>在工具运行历史里查看每一步；满意的流程可以保存为工作流，下次直接复用。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="requirements">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="kicker">系统要求</div>
+            <h2>为 Windows 桌面设计</h2>
+          </div>
+          <p>应用自带 Python 运行时与依赖，不需要目标机器预装 Python 或 Node。模型本身的硬件需求取决于你选择的模型规模。</p>
+        </div>
+        <table class="req">
           <tbody>
-            <tr>
-              <td>操作系统</td>
-              <td>Windows 10 1909+ / Windows 11（64位）</td>
-              <td>Windows 11（64位）</td>
-            </tr>
-            <tr>
-              <td>CPU</td>
-              <td>i5-8400 / Ryzen 5 2600</td>
-              <td>i7-10700K / Ryzen 7 5800X</td>
-            </tr>
-            <tr>
-              <td>内存</td>
-              <td>12GB（轻量模型）</td>
-              <td>32GB（更舒适）</td>
-            </tr>
-            <tr>
-              <td>GPU（可选）</td>
-              <td>集显可用（CPU 推理）</td>
-              <td>RTX 30系 / RTX 40系，50系支持不完善</td>
-            </tr>
-            <tr>
-              <td>存储</td>
-              <td>应用 20GB + 模型空间</td>
-              <td>NVMe SSD 1TB+</td>
-            </tr>
+            <tr><th>操作系统</th><td>Windows 10 1909 或更高版本 / Windows 11（64 位）</td></tr>
+            <tr><th>处理器</th><td>x64；建议 4 核及以上</td></tr>
+            <tr><th>内存</th><td>最低 8 GB；运行较大本地模型建议 16–32 GB</td></tr>
+            <tr><th>显卡</th><td>可选。支持 CPU 推理；GPU 可加速本地模型</td></tr>
+            <tr><th>存储</th><td>应用约 1 GB；本地模型与文档另计</td></tr>
+            <tr><th>网络</th><td>云端模型需要网络；本地模型可离线使用</td></tr>
           </tbody>
         </table>
+        <p class="fineprint">
+          本地模型说明：本地模型的自动部署由对话里的 AI 完成，因此需要先接入一个云端模型；没有云端模型时无法启动自动部署。
+          已有模型文件可以在「设置 → 本地运行时」手动导入。
+        </p>
       </div>
     </section>
 
-    <section class="section" id="privacy">
+    <section id="privacy">
       <div class="container">
-        <h2>隐私与合规说明</h2>
-        <p class="lead">微软商店上架通常会审核隐私说明与支持信息。本页面提供简明承诺，详见 <a href="privacy.html"><b>隐私政策</b></a>。</p>
-
-        <div class="grid cols-2">
-          <div class="card">
-            <div class="card-head">
-              <div class="icon"><img src="assets/icons/hard-drive.svg" alt="" /></div>
-              <div>
-                <div class="title">本地优先</div>
-                <small>默认不上传对话与文档内容</small>
-              </div>
-            </div>
-            <ul>
-              <li>对话、知识库、配置等数据以本地存储为主</li>
-              <li>是否联网取决于你选择的模型/插件/更新策略</li>
-              <li>建议在隐私政策中明确：收集项、用途、保留期与删除方式</li>
-            </ul>
+        <div class="band">
+          <div>
+            <div class="kicker">隐私与数据</div>
+            <h2>你的文件、对话和密钥，默认留在本机</h2>
+            <p>应用不含遥测、埋点或崩溃上报。使用云模型时，请求由你的设备直接发往你配置的服务商；使用本地模型时，数据不离开设备。</p>
           </div>
-
-          <div class="card">
-            <div class="card-head">
-              <div class="icon"><img src="assets/icons/settings.svg" alt="" /></div>
-              <div>
-                <div class="title">透明可控</div>
-                <small>面向商店审核的材料准备</small>
-              </div>
-            </div>
-            <ul>
-              <li>提供可访问的隐私政策 URL</li>
-              <li>提供支持 URL / 联系方式（邮箱、官网或工单）</li>
-              <li>在商店描述中避免不可验证的绝对化声明</li>
-            </ul>
+          <div class="actions">
+            <a class="btn primary" href="privacy.html">阅读隐私政策</a>
+            <a class="btn ghost" href="support.html">支持与联系</a>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="screens">
+    <section id="faq">
       <div class="container">
-        <h2>商店素材与截图（占位）</h2>
-        <p class="lead">你可以把真实截图放到 <b>website/assets/screenshots/</b> 并替换下面占位图块（微软商店强烈建议提供清晰截图）。</p>
-
-        <div class="grid cols-3">
-          <div class="card">
-            <div style="height:160px;border-radius:14px;border:1px solid var(--stroke);background:linear-gradient(135deg, rgba(124,58,237,.25), rgba(34,211,238,.18));"></div>
-            <p style="margin:10px 0 0; color:var(--muted); font-size:13px;">模型管理页截图（建议 1366×768 以上）</p>
+        <div class="section-head">
+          <div>
+            <div class="kicker">FAQ</div>
+            <h2>常见问题</h2>
           </div>
-          <div class="card">
-            <div style="height:160px;border-radius:14px;border:1px solid var(--stroke);background:linear-gradient(135deg, rgba(96,165,250,.22), rgba(124,58,237,.16));"></div>
-            <p style="margin:10px 0 0; color:var(--muted); font-size:13px;">聊天界面截图（展示 Markdown / 代码）</p>
-          </div>
-          <div class="card">
-            <div style="height:160px;border-radius:14px;border:1px solid var(--stroke);background:linear-gradient(135deg, rgba(34,211,238,.20), rgba(96,165,250,.14));"></div>
-            <p style="margin:10px 0 0; color:var(--muted); font-size:13px;">RAG 知识库页截图（导入/检索）</p>
-          </div>
+          <p>更多问题可以通过支持页面联系。提交问题时建议附上版本号、系统版本与复现步骤。</p>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>不配置 API Key 可以使用吗？</summary>
+            <p>可以。文档编辑、文件管理、插件/技能、本地模型等本地功能不依赖云端 Key。云模型功能需要你自己配置对应服务商的 Key；安装包不预置任何 Key。</p>
+          </details>
+          <details>
+            <summary>应用会上传我的对话或文件吗？</summary>
+            <p>应用没有遥测、埋点或崩溃上报。只有当你主动使用云模型或联网功能时，请求才会由你的设备直接发往你配置的服务商或目标网站；本地模型推理不离开设备。</p>
+          </details>
+          <details>
+            <summary>插件、MCP 和本地模型安全吗？</summary>
+            <p>插件与 MCP 连接器都需要你显式安装或连接；插件会经过静态扫描、权限声明与沙箱子进程运行。应用不预装第三方插件或模型，也不会静默安装软件。应用自身集成了 Electron/Chromium、TinyMCE 编辑器、Python 运行时及开源依赖库，这些组件随安装包分发。</p>
+          </details>
+          <details>
+            <summary>本地模型需要先接入云端模型吗？</summary>
+            <p>需要。本地模型的自动部署由对话里的 AI 执行：先接入一个云端模型，再对 AI 说「帮我装个本地模型」。没有云端模型时无法启动自动部署；已有模型文件可以在「设置 → 本地运行时」手动导入。</p>
+          </details>
+          <details>
+            <summary>可以把功能页拆成多个窗口吗？</summary>
+            <p>可以。对话、文档、插件、设置、MCP、工作流等功能页可以独立成浮窗，同一功能可多开，支持自由拖动与缩放、跨屏摆放与最小化驻留，按你的工作习惯任意布局。</p>
+          </details>
+          <details>
+            <summary>2.0 和旧版 Doo AI 是什么关系？</summary>
+            <p>2.0 是同一产品的完整重构与改名，沿用同一应用身份。老用户可以通过 Microsoft Store 更新，不需要重新购买或重新安装。</p>
+          </details>
+          <details>
+            <summary>为什么应用需要 runFullTrust？</summary>
+            <p>Doo AI Atelier 是桌面桥全信任应用，需要访问本地文件、启动本地模型进程并使用桌面集成能力。该能力会在商店提交时说明用途，并接受审核。</p>
+          </details>
+          <details>
+            <summary>支持哪些模型？</summary>
+            <p>支持用户自配的 OpenAI 兼容云端端点，以及 llama.cpp 等本地模型引擎。具体可用模型与格式以应用内实际支持为准。</p>
+          </details>
         </div>
       </div>
     </section>
 
-    <section class="section" id="faq">
+    <section class="download" id="download">
       <div class="container">
-        <h2>FAQ</h2>
-        <p class="lead">整理了微软商店用户最常问的几个问题，方便直接粘贴到商店描述或支持页。</p>
-
-        <div class="accordion">
-          <details class="details">
-            <summary>为什么需要 runFullTrust 权限？</summary>
-            <p>用于本地文件系统访问、模型文件管理、启动与监控本地 AI 进程、桌面集成能力等。具体权限说明建议在商店“功能/权限”与隐私政策中保持一致。</p>
-          </details>
-          <details class="details">
-            <summary>没有 GPU 可以使用吗？</summary>
-            <p>可以。应用支持 CPU 推理，但性能取决于模型规模与硬件配置。拥有 GPU 通常能获得更流畅的体验。</p>
-          </details>
-          <details class="details">
-            <summary>支持哪些模型与格式？</summary>
-            <p>支持多种主流本地模型格式（以当前版本实际实现为准）。建议在商店描述中列出已验证的格式与示例模型，并避免夸大兼容性范围。</p>
-          </details>
-          <details class="details">
-            <summary>是否会收集或上传我的数据？</summary>
-            <p>本项目主张“本地优先”。最终以 <a href="privacy.html"><b>隐私政策</b></a> 为准：明确是否有遥测/崩溃日志、是否联网检查更新、以及用户数据的删除方式。</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="download">
-      <div class="container">
-        <h2>下载与安装</h2>
-        <p class="lead">发布到微软商店后，把下面的链接替换为你的真实商店 URL（apps.microsoft.com）。</p>
-        <div class="split">
-          <div class="card">
-            <div class="card-head">
-              <div class="icon"><img src="assets/icons/model.svg" alt="" /></div>
-              <div>
-                <div class="title">微软商店（推荐）</div>
-                <small>更适合普通用户</small>
-              </div>
-            </div>
-            <ul>
-              <li>在商店页面点击“获取/安装”</li>
-              <li>首次启动后扫描模型文件夹</li>
-              <li>如需帮助：<a href="support.html"><b>支持与联系</b></a></li>
-            </ul>
-          </div>
-          <div class="card">
-            <div class="card-head">
-              <div class="icon"><img src="assets/icons/settings.svg" alt="" /></div>
-              <div>
-                <div class="title">开发/测试安装</div>
-                <small>适合内测与企业环境</small>
-              </div>
-            </div>
-            <ul>
-              <li>企业/内测建议使用签名与集中部署流程</li>
-              <li>对外发布请以商店版本为准</li>
-              <li>如需定制支持：Doo-ai@foxmail.com</li>
-            </ul>
-          </div>
-        </div>
+        <div class="kicker">获取应用</div>
+        <h2>在 Microsoft Store 获取 Doo AI Atelier</h2>
+        <p>在 Microsoft Store 搜索 <strong>Doo AI</strong>，即可找到并安装 Doo AI Atelier。</p>
+        <a class="btn primary" href="https://apps.microsoft.com/search?query=Doo%20AI" target="_blank" rel="noopener">微软商店搜索 Doo AI</a>
+        <div class="note">应用为本地 AI 工作站，不提供模型服务；AI 能力由你自配的云端模型或本地模型提供。</div>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <div style="display:flex; gap:10px; align-items:center;">
-            <img src="assets/logo.svg" alt="" style="width:26px;height:26px" />
-            <div style="font-weight:820">Doo AI</div>
-          </div>
-          <p style="margin:10px 0 0; line-height:1.6;">本地 AI 模型管理与交互桌面应用（Windows）。</p>
-          <hr class="sep" />
-          <small>© 2026 Doo AI 团队（如需商店合规，请在此处填入主体/版权信息）。</small>
-        </div>
-        <div>
-          <div class="card" style="padding:14px">
-            <div style="font-weight:800; margin-bottom:8px;">上架必备链接</div>
-            <div style="display:grid; gap:8px; font-size:13px; color:var(--muted)">
-              <a href="privacy.html"><b>隐私政策</b>（Privacy Policy URL）</a>
-              <a href="support.html"><b>支持与联系</b>（Support URL）</a>
-              <a href="#requirements"><b>系统要求</b></a>
-            </div>
-          </div>
-        </div>
+  <footer>
+    <div class="container foot-grid">
+      <div>
+        <div><strong>Doo AI Atelier</strong> · 可扩展的本地优先 AI 工作站</div>
+        <div>© 2026 Doo AI Atelier. Microsoft 与 Microsoft Store 是 Microsoft Corporation 的商标。</div>
+      </div>
+      <div class="foot-links">
+        <a href="privacy.html">隐私政策</a>
+        <a href="support.html">支持与联系</a>
+        <a href="mailto:doo-ai@foxmail.com">doo-ai@foxmail.com</a>
       </div>
     </div>
   </footer>
-
-  <script src="app.js" defer></script>
 </body>
 </html>
-
-

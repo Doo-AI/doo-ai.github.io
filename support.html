@@ -1,97 +1,108 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="color-scheme" content="dark light" />
-  <title>Doo AI 支持与联系</title>
-  <meta name="description" content="Doo AI 支持与联系页面：常见问题、反馈渠道与故障排查建议。" />
-  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="styles.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doo AI Atelier 支持与联系 | Support</title>
+<style>
+  :root { --ink:#1f2430; --sub:#5b6472; --line:#e3e6ec; --bg:#ffffff; --card:#f6f7fa; --accent:#4460ff; }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:40px 20px 80px; background:var(--bg); color:var(--ink);
+         font:15px/1.75 -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+  .wrap { max-width:860px; margin:0 auto; }
+  h1 { font-size:26px; margin:0 0 6px; }
+  .meta { color:var(--sub); font-size:13px; margin-bottom:28px; }
+  h2 { font-size:18px; margin:34px 0 10px; padding-bottom:6px; border-bottom:1px solid var(--line); }
+  h3 { font-size:15px; margin:20px 0 6px; }
+  p, li { color:#333b47; }
+  ul { padding-left:22px; margin:8px 0; }
+  li { margin:4px 0; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 18px; margin:12px 0; }
+  .en { margin-top:56px; padding-top:24px; border-top:2px solid var(--line); }
+  a { color:var(--accent); }
+  code { background:var(--card); border-radius:4px; padding:1px 6px; font-size:13px; }
+</style>
 </head>
 <body>
-  <header class="nav">
-    <div class="container">
-      <div class="nav-inner">
-        <a class="brand" href="index.html">
-          <img src="assets/logo.svg" alt="Doo AI" />
-          <div>
-            <div class="name">Doo AI</div>
-            <div class="tag">支持与联系</div>
-          </div>
-        </a>
-        <nav class="nav-links" aria-label="页面导航">
-          <a class="btn" href="privacy.html">隐私政策</a>
-          <a class="btn" href="index.html">返回首页</a>
-        </nav>
-      </div>
-    </div>
-  </header>
+<div class="wrap">
+  <p style="margin:0 0 18px;font-size:14px"><a href="./">← 返回 Doo AI Atelier 首页</a></p>
 
-  <main class="section">
-    <div class="container">
-      <h2>支持与联系（Support URL）</h2>
-      <p class="lead">微软商店通常要求提供支持 URL。建议放入：反馈渠道、FAQ、故障排查、版本信息。</p>
+  <h1>Doo AI Atelier 支持与联系</h1>
+  <p class="meta">适用于 2.0.0 · Windows 10 1909+ / Windows 11（64 位）</p>
 
-      <div class="grid cols-2">
-        <div class="card">
-          <div class="card-head">
-            <div class="icon"><img src="assets/icons/message.svg" alt="" /></div>
-            <div>
-              <div class="title">联系方式</div>
-              <small>请替换为真实渠道</small>
-            </div>
-          </div>
-          <ul>
-            <li>支持邮箱：doo-ai@foxmail.com</li>
-            <li>官网：https://doo-ai.github.io/</li>
-          </ul>
-          <div class="callout" style="margin-top:10px">
-            提交问题建议附带：版本号、系统版本、模型名称/大小、复现步骤、日志片段（避免包含敏感信息）。
-          </div>
-        </div>
+  <p>遇到问题、需要反馈，或希望举报不适当的 AI 生成内容，可以通过下面的渠道联系。提交问题时请尽量附上版本号、Windows 版本、复现步骤与相关日志片段（请勿发送 API Key、密码或其他敏感信息）。</p>
 
-        <div class="card">
-          <div class="card-head">
-            <div class="icon"><img src="assets/icons/settings.svg" alt="" /></div>
-            <div>
-              <div class="title">快速排查</div>
-              <small>常见故障处理</small>
-            </div>
-          </div>
-          <ul>
-            <li>启动失败：检查模型文件完整性与权限</li>
-            <li>推理慢：尝试量化模型 / 降低上下文长度</li>
-            <li>显存不足：切换更小模型或调整 GPU/显存配置</li>
-            <li>RAG 慢：优化分块策略，减少索引规模</li>
-          </ul>
-        </div>
-      </div>
+  <div class="card">
+    <strong>支持邮箱：</strong><a href="mailto:doo-ai@foxmail.com">doo-ai@foxmail.com</a><br>
+    <strong>隐私政策：</strong><a href="privacy.html">https://doo-ai.github.io/privacy.html</a>
+  </div>
 
-      <div class="card" style="margin-top:14px">
-        <div class="card-head">
-          <div class="icon"><img src="assets/icons/database.svg" alt="" /></div>
-          <div>
-            <div class="title">数据删除说明</div>
-            <small>建议写得更具体，便于审核</small>
-          </div>
-        </div>
-        <ul>
-          <li>你可以在应用内删除会话与知识库数据（以实际功能为准）</li>
-          <li>卸载应用通常会移除本地应用数据（以 Windows 行为与版本实现为准）</li>
-          <li>如需要人工协助，请通过支持邮箱联系</li>
-        </ul>
-      </div>
-    </div>
-  </main>
+  <h2>一、快速排查</h2>
+  <h3>1. 应用无法启动或界面空白</h3>
+  <ul>
+    <li>确认系统为 Windows 10 1909 或更高版本、64 位。</li>
+    <li>关闭其他正在运行的同名实例后重试。</li>
+    <li>如果安装的是 MSIX 商店版，请在“设置 → 应用”中确认应用状态；必要时重置应用。</li>
+    <li>仍无法启动时，把 Windows 事件查看器中的错误摘要发给支持邮箱。</li>
+  </ul>
 
-  <footer class="footer">
-    <div class="container">
-      <small>建议在此页长期维护：已知问题、更新日志与下载入口。</small>
-    </div>
-  </footer>
+  <h3>2. 对话提示未配置模型或请求失败</h3>
+  <ul>
+    <li>云模型需要在 设置 → API 与模型 中填入你自己的 API Key、模型名与服务地址。</li>
+    <li>本地模型可以通过云端模型帮助配置（在对话里让 AI 部署），也可以由你自行在 设置 → 本地运行时 中配置/加载引擎与模型文件。</li>
+    <li>安装包不预置任何 API Key；首次启动需要你自行配置。</li>
+    <li>请求失败时请检查网络、服务商余额与 Key 权限；错误信息可在对话或日志中查看。</li>
+  </ul>
 
-  <script src="app.js" defer></script>
+  <h3>3. 本地模型加载慢或显存不足</h3>
+  <ul>
+    <li>尝试更小的量化模型，或降低上下文长度与批大小。</li>
+    <li>没有独立显卡时使用 CPU 推理；较大模型建议 16–32 GB 内存。</li>
+    <li>模型文件较大时，请确认磁盘空间与模型路径可读。</li>
+  </ul>
+
+  <h3>4. 插件或 MCP 无法安装 / 连接</h3>
+  <ul>
+    <li>插件安装需要你在界面中显式确认；请检查静态扫描结果与权限声明。</li>
+    <li>MCP 连接器需要本地命令可执行；确认命令路径、参数与环境变量。</li>
+    <li>应用不会静默安装第三方软件，也不会预装第三方插件。</li>
+  </ul>
+
+  <h2>二、举报不适当的 AI 生成内容</h2>
+  <p>如果 AI 生成了不适当内容，请发送邮件至 <a href="mailto:doo-ai@foxmail.com?subject=Doo%20AI%20Atelier%20AI%20Content%20Report">doo-ai@foxmail.com</a>，标题注明“AI 内容举报”，并附上会话时间、模型来源与必要截图。我们会在合理时间内核查。</p>
+  <p>你也可以在应用内通过 设置 → 执行与权限 → 安全与审计 的「复制举报邮箱」与「隐私政策」入口获取相同信息。</p>
+
+  <h2>三、数据删除与卸载</h2>
+  <ul>
+    <li>会话、设置、日志等应用数据保存在本机应用数据目录；你可以在 设置 → 数据清理 中逐类清理。</li>
+    <li>工作目录中的文档、插件、技能与导出文件由你自行管理；卸载应用不会自动删除这些个人文件。</li>
+    <li>如需删除全部应用数据，可在卸载后手动删除应用数据目录；MSIX 商店版可通过“重置应用”清空容器数据。</li>
+    <li>删除请求也可以发送到支持邮箱，我们会提供操作指引。</li>
+  </ul>
+
+  <h2>四、版本与系统信息</h2>
+  <p>提交问题时建议附上：</p>
+  <ul>
+    <li>应用版本（设置 → 关于 / 构建信息，例如 2.0.0）</li>
+    <li>Windows 版本与系统架构（x64）</li>
+    <li>使用的模型来源（云端服务商 / 本地模型名称与大小）</li>
+    <li>复现步骤、实际结果与预期结果</li>
+    <li>相关日志片段（请先移除 API Key、用户名、文件路径等敏感信息）</li>
+  </ul>
+
+  <div class="en">
+    <h1>Doo AI Atelier Support</h1>
+    <p class="meta">For version 2.0.0 · Windows 10 1909+ / Windows 11 (64-bit)</p>
+    <p>For help, feedback, or to report inappropriate AI-generated content, contact <a href="mailto:doo-ai@foxmail.com">doo-ai@foxmail.com</a>. Please include the app version, Windows version, steps to reproduce, and relevant logs — never send API keys, passwords, or other secrets.</p>
+    <ul>
+      <li><strong>No model configured:</strong> add your own cloud API key in Settings → API &amp; Models. For automatic local-model deployment, connect a cloud model first and ask the AI in chat; existing model files can be imported manually in Settings → Local Runtime. The installer ships with no preloaded keys.</li>
+      <li><strong>Local model slow / out of memory:</strong> try a smaller quantized model, lower context size, or CPU inference.</li>
+      <li><strong>Plugins / MCP:</strong> installations require your explicit confirmation; MCP servers need an executable local command.</li>
+      <li><strong>Data deletion:</strong> use Settings → Data Cleanup, or remove the app data directory after uninstall. Files in your working directory are never deleted automatically.</li>
+      <li><strong>Report AI content:</strong> email <a href="mailto:doo-ai@foxmail.com?subject=Doo%20AI%20Atelier%20AI%20Content%20Report">doo-ai@foxmail.com</a> with the subject “AI Content Report”.</li>
+    </ul>
+    <p>Privacy policy: <a href="privacy.html">https://doo-ai.github.io/privacy.html</a></p>
+  </div>
+</div>
 </body>
 </html>
-

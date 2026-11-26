@@ -1,0 +1,94 @@
+<svg width="800" height="800" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <!-- 外层容器：居中对齐 -->
+  <g transform="translate(400, 400)">
+    <!-- 外圈灯光层1：内层细光晕（快速脉冲） -->
+    <circle cx="0" cy="0" r="175" fill="none" stroke="url(#outerGlow1)" stroke-width="5" opacity="0.8">
+      <animate attributeName="opacity" values="0.7;0.9;0.7" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="175;178;175" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <!-- 外圈灯光层2：中层主光晕（慢缩放+脉冲） -->
+    <circle cx="0" cy="0" r="185" fill="none" stroke="url(#outerGlow2)" stroke-width="8" opacity="0.7">
+      <animate attributeName="opacity" values="0.6;0.85;0.6" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="185;192;185" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <!-- 外圈灯光层3：外层柔光晕（超慢扩散） -->
+    <circle cx="0" cy="0" r="195" fill="none" stroke="url(#outerGlow3)" stroke-width="6" opacity="0.5">
+      <animate attributeName="opacity" values="0.4;0.6;0.4" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="195;205;195" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- 核心：紫色大圆（静止，细微明暗） -->
+    <circle cx="0" cy="0" r="80" fill="url(#purpleGrad)" opacity="0.98">
+      <animate attributeName="opacity" values="0.97;0.99;0.97" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- 小圆容器：收敛轨道+放开回位循环 -->
+    <!-- 1. 粉色小圆：收敛轨道+放开回位循环 -->
+    <g>
+      <circle cx="0" cy="0" r="50" fill="url(#pinkGrad)" opacity="0.98">
+        <animate attributeName="opacity" values="0.97;0.99;0.97" dur="4s" repeatCount="indefinite"/>
+      </circle>
+      <!-- 轨迹：原点→放开→回原点（闭合循环） -->
+      <animateMotion
+        path="M-30,-20 A30,20 0 1,1 -20,-25 A30,20 0 1,1 -30,-20"
+        dur="12s"
+        repeatCount="indefinite"/>
+    </g>
+    <!-- 2. 蓝色小圆：收敛轨道+放开回位循环 -->
+    <g>
+      <circle cx="0" cy="0" r="45" fill="url(#blueGrad)" opacity="0.98">
+        <animate attributeName="opacity" values="0.97;0.99;0.97" dur="5s" repeatCount="indefinite"/>
+      </circle>
+      <animateMotion
+        path="M25,15 A25,20 0 1,1 20,20 A25,20 0 1,1 25,15"
+        dur="10s"
+        repeatCount="indefinite"
+        begin="1s"/>
+    </g>
+    <!-- 3. 浅紫小圆：收敛轨道+放开回位循环 -->
+    <g>
+      <circle cx="0" cy="0" r="40" fill="url(#lightPurpleGrad)" opacity="0.98">
+        <animate attributeName="opacity" values="0.97;0.99;0.97" dur="6s" repeatCount="indefinite"/>
+      </circle>
+      <animateMotion
+        path="M-5,10 A20,15 0 1,1 0,5 A20,15 0 1,1 -5,10"
+        dur="8s"
+        repeatCount="indefinite"
+        begin="2s"/>
+    </g>
+  </g>
+
+  <!-- 渐变定义：原版配色+灯光分层渐变 -->
+  <defs>
+    <!-- 外圈灯光分层渐变 -->
+    <linearGradient id="outerGlow1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff6666" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ff2222" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="outerGlow2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff4444" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#880000" stop-opacity="0.4"/>
+    </linearGradient>
+    <linearGradient id="outerGlow3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff8888" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#cc1111" stop-opacity="0.3"/>
+    </linearGradient>
+    <!-- 主体配色 -->
+    <radialGradient id="purpleGrad" cx="50%" cy="50%" r="50%" fx="45%" fy="45%">
+      <stop offset="0%" stop-color="#9d4edd"/>
+      <stop offset="100%" stop-color="#5a189a"/>
+    </radialGradient>
+    <radialGradient id="pinkGrad" cx="50%" cy="50%" r="50%" fx="40%" fy="40%">
+      <stop offset="0%" stop-color="#ff6b9d"/>
+      <stop offset="100%" stop-color="#d90429"/>
+    </radialGradient>
+    <radialGradient id="blueGrad" cx="50%" cy="50%" r="50%" fx="60%" fy="60%">
+      <stop offset="0%" stop-color="#00ccff"/>
+      <stop offset="100%" stop-color="#0077b6"/>
+    </radialGradient>
+    <radialGradient id="lightPurpleGrad" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#b794f4"/>
+      <stop offset="100%" stop-color="#742dd2"/>
+    </radialGradient>
+  </defs>
+</svg>
